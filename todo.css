@@ -1,0 +1,103 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Main Container */
+.container {
+  width: 30rem;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 5px 5px 15px 2px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+}
+
+
+.header {
+  width: 95%;
+  display: flex;
+  gap: 20px;
+}
+
+#enterTask {
+  padding: 10px 15px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 80%;
+  outline: none;
+}
+
+.addBtn {
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: 0.3s all linear;
+  cursor: pointer;
+  background: #eee;
+  border: 1px solid #999;
+}
+
+.addBtn:active {
+  transform: scale(0.9);
+}
+
+
+.content {
+  width: 100%;
+  padding: 10px;
+}
+
+
+.task {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  max-width: 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons inside Tasks */
+.btn {
+  display: flex;
+  gap: 10px;
+}
+
+.editBtn, .cancelBtn {
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #eee;
+  border: 1px solid #999;
+  transition: 0.3s;
+}
+
+.editBtn:hover, .cancelBtn:hover {
+  background: #ddd;
+}
+
+.saveBtn{
+  display: none;
+}
+#editInput{
+  display: none;
+}
